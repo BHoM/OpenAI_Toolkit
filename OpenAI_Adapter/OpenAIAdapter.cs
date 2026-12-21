@@ -1,6 +1,6 @@
 /*
  * This file is part of the Buildings and Habitats object Model (BHoM)
- * Copyright (c) 2015 - 2026, the respective contributors. All rights reserved.
+ * Copyright (c) 2015 - 2027, the respective contributors. All rights reserved.
  *
  * Each contributor holds copyright over their respective contributions.
  * The project versioning (Git) records all such contribution source information.
@@ -34,7 +34,6 @@ namespace BH.Adapter.OpenAI
         /****               Constructors                ****/
         /***************************************************/
 
-        [PreviousVersion("10.0", "BH.Adapter.OpenAI.OpenAIAdapter(System.String, BH.oM.Adapters.OpenAI.Authorization.IAuthorizationSource)")]
         [Description("Adapter executing commands against a model deployment through OpenAI's API, e.g. generating responses or chat completions.")]
         [Input("url", "Base URL of the OpenAI v1 API, to which each command appends its own endpoint, e.g. https://<resource>.openai.azure.com/openai/v1/ for Azure or https://api.openai.com/v1/ for OpenAI.")]
         [Input("model", "Name of the model deployment to execute commands with, e.g. gpt-6-luna.")]
@@ -68,4 +67,5 @@ namespace BH.Adapter.OpenAI
         /***************************************************/
     }
 }
+
 
